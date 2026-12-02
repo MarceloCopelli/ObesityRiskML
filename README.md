@@ -16,20 +16,17 @@ Os dados não estão incluídos neste repositório. Para executá-lo, você deve
 3. Salvá-los na raiz do projeto antes da execução.
 
 ## Ambiente e Dependências
-Este projeto foi desenvolvido e testado com **Python 3.12**. Ao abrir o notebook (`ObesityRiskML.ipynb`), selecione o kernel do Python 3.12.
+Este projeto foi desenvolvido e testado com **Python 3.12**.
 
-Recomenda-se criar um ambiente virtual com essa versão:
-
-```bash
-python3.12 -m venv .venv
-source .venv/bin/activate      # Linux/macOS
-.venv\Scripts\activate         # Windows
-```
+Ao abrir o notebook (`ObesityRiskML.ipynb`) no VS Code:
+1. Clique em **Select Kernel** (canto superior direito).
+2. Escolha **Python Environments...**.
+3. Selecione o interpretador **Python 3.12**.
 
 Em seguida, instale as bibliotecas necessárias:
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
 ## Ordem de Execução
