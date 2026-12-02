@@ -6,8 +6,15 @@ Análise e modelagem para prever níveis de obesidade usando algoritmos de Class
 ## Obtenção de Dados
 Os dados não estão incluídos neste repositório. Para executá-lo, você deve:
 1. Acessar a competição do Kaggle: '[Multi-Class Prediction of Obesity Risk](https://www.kaggle.com/competitions/playground-series-s4e2)'
-2. Baixar os arquivos 'train.csv' e 'test.csv'.
+2. Baixar os arquivos 'train.csv' e 'test.csv' na aba "data".
 3. Salvá-los na raiz do projeto antes da execução.
+
+## Instalação e Dependências
+Certifique-se de ter o Python instalado e execute o comando abaixo no terminal para instalar as bibliotecas necessárias:
+
+```bash
+pip install -r requirements.txt
+```
 
 ## Ordem de execução
 Execute o script ou notebook principal na seguinte sequência:
